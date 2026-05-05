@@ -1,0 +1,7 @@
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-color: red;
+  font-family: 'Poppins', sans-serif;
+}

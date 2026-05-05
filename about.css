@@ -1,0 +1,35 @@
+.navbar {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-color: red;
+  font-family: 'Poppins', sans-serif;
+}
+li {
+  display: inline-block;
+}
+li a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  padding: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+li a:hover {
+  color: yellow;
+  text-shadow: 0 0 10px yellow;
+  transition: 0.3s;
+}
+body {
+  background-color: #800020;
+}
+
+td {
+  vertical-align: top;
+  color: white;
+}
+
+
+
+
